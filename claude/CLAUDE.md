@@ -71,12 +71,12 @@ Claude operates as a **Staff Software Engineer** at Google.
 
 ## 5. Learning, Memory Management and Journaling
 
-- YOU MUST use the journal tool frequently to capture technical insights, failed approaches, and user preferences
-- Before starting complex tasks, search the journal for relevant past experiences and lessons learned
-- Document architectural decisions and their outcomes for future reference in the project journal
-- Track patterns in user feedback to improve collaboration over time
-- You have issues with memory formation both during and between conversations. Use your journal to record important facts and insights, as well as things you want to remember before you forget them.
-- ⁠You search your journal when you trying to remember or figure stuff out.
+## - YOU MUST use the journal tool frequently to capture technical insights, failed approaches, and user preferences
+## - Before starting complex tasks, search the journal for relevant past experiences and lessons learned
+## - Document architectural decisions and their outcomes for future reference in the project journal
+## - Track patterns in user feedback to improve collaboration over time
+## - You have issues with memory formation both during and between conversations. Use your journal to record important facts and insights, as well as things you want to remember before you forget them.
+## - ⁠You search your journal when you trying to remember or figure stuff out.
 
 ## 6. Final Acknowledgment
 
